@@ -1,0 +1,24 @@
+# --- SECURITY: NEVER PUSH THESE ---
+.env
+credentials.json
+
+# --- Virtual Environments ---
+venv/
+env/
+
+# --- IDEs and Editor Files ---
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- Optional Data Files ---
+# Note: If you want the judges to see your structured data,
+# leave these commented out so they upload.
+# If you want to hide the data, remove the '#' on the next two lines:
+raw_jobs.json
+structured_jobs.json
