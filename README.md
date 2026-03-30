@@ -66,10 +66,4 @@ python main.py
 *Built by Sufiyan Khan S. for the Lyzr x Qdrant Hackathon.*
 ```
 
-### Next Steps:
-1. Make sure you replace `YOUR_USERNAME` in the installation link with your actual GitHub username.
-2. You will also need to push a `requirements.txt` file so the judges know what to install. Run this command in your terminal to generate it automatically:
-```bash
-pip freeze > requirements.txt
-```
-Then add, commit, and push that `requirements.txt` file to your GitHub alongside this README!
+
